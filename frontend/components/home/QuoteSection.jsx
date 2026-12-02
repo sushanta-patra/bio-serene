@@ -2,7 +2,10 @@ import SectionHeading from "./SectionHeading";
 
 export default function QuoteSection() {
   return (
-    <section className="content-section content-section-dark" id="quote">
+    <section
+      className="content-section content-section-soft quote-section"
+      id="quote"
+    >
       <div className="story-grid">
         <SectionHeading
           eyebrow="Request a quote"

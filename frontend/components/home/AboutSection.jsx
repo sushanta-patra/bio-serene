@@ -1,52 +1,39 @@
-import SectionHeading from "./SectionHeading";
-
 export default function AboutSection({ strengths }) {
   return (
-    <section className="content-section content-section-muted" id="about">
-      <div className="story-grid">
-        <SectionHeading
-          eyebrow="About BioSerene"
-          title={
-            <>
-              One team, start to <span className="heading-accent">finish.</span>
-            </>
-          }
-        />
-        <div className="story-copy">
-          <p>
-            BioSerene is a US-based contract manufacturer supporting skincare,
-            haircare, cosmetics, and wellness brands from concept through
-            production.
-          </p>
-          <p>
-            Product development can involve many moving parts. BioSerene brings
-            formulation, research and development, packaging, and manufacturing
-            support together to help keep your project moving.
-          </p>
-          <p>
-            Based in Palm City, Florida, the team works with brands on tailored
-            programs for skincare, haircare, cosmetics, and nutraceutical
-            products.
-          </p>
+    <section
+      className="content-section content-section-muted about-section"
+      id="about"
+    >
+      <div className="about-graphic">
+        <div className="about-heading">
+          <p className="eyebrow">About / The BioSerene difference</p>
+          <h2>
+            One team, start to <span>finish.</span>
+          </h2>
         </div>
-      </div>
-      <div className="about-strengths-heading">
-        <SectionHeading
-          eyebrow="The BioSerene difference"
-          title={
-            <>
-              Built for <span className="heading-accent">brand growth.</span>
-            </>
-          }
-        />
-      </div>
-      <div className="strength-list">
-        {strengths.map(({ title, description }) => (
-          <article className="strength-item" key={title}>
-            <h3>{title}</h3>
-            <p>{description}</p>
-          </article>
-        ))}
+
+        <div className="about-summary">
+          <p>
+            US-based manufacturing for skincare, haircare, cosmetics, and
+            wellness brands—from concept to production.
+          </p>
+          <span>Palm City, Florida</span>
+        </div>
+
+        <div className="strength-journey" aria-label="BioSerene strengths">
+          <div className="journey-line" aria-hidden="true">
+            <span />
+          </div>
+          {strengths.map(({ title, description }, index) => (
+            <article className="strength-node" key={title}>
+              <span className="strength-index">0{index + 1}</span>
+              <div>
+                <h3>{title}</h3>
+                <p>{description}</p>
+              </div>
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   );

@@ -3,14 +3,15 @@ import SectionHeading from "./SectionHeading";
 export default function ContactSection({ details }) {
   return (
     <section
-      className="content-section content-section-muted"
+      className="content-section content-section-muted contact-section"
       id="contact-details"
     >
       <SectionHeading
         eyebrow="We are here to help"
         title={
           <>
-            Contact our <span className="heading-accent">team.</span>
+            <span className="contact-heading-line">Contact our</span>{" "}
+            <span className="contact-heading-line heading-accent">team.</span>
           </>
         }
       />

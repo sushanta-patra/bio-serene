@@ -13,6 +13,8 @@ export const services = [
     description:
       "Work with formulation specialists to develop products around your specifications and brand needs.",
     tag: "Research / Development / Formulation",
+    image: "/images/bio-serene-skincare.png",
+    imageAlt: "Custom skincare formulation",
   },
   {
     number: "02",
@@ -20,6 +22,8 @@ export const services = [
     description:
       "Build your product line with private label options and support for product and packaging development.",
     tag: "Product / Brand / Packaging",
+    image: "/images/facial-treatment.jpg",
+    imageAlt: "Private label facial skincare products",
   },
   {
     number: "03",
@@ -27,43 +31,8 @@ export const services = [
     description:
       "Coordinate production from early planning through finished product, with options for different production needs.",
     tag: "Skincare / Haircare / Wellness",
-  },
-];
-
-export const productCategories = [
-  {
-    title: "Facial skincare",
-    description: "Cleansers, toners, serums, moisturizers, and masks.",
-  },
-  {
-    title: "Haircare",
-    description: "Shampoos, conditioners, scalp care, and styling products.",
-  },
-  {
-    title: "Body care",
-    description: "Body washes, lotions, scrubs, and everyday essentials.",
-  },
-  {
-    title: "Wellness",
-    description: "Example nutraceutical formats such as capsules and powders.",
-  },
-];
-
-export const capabilities = [
-  {
-    title: "Research and development",
-    description:
-      "Explore product concepts and formulation options with support from the BioSerene team.",
-  },
-  {
-    title: "Lab testing",
-    description:
-      "Product and ingredient testing helps inform development and quality review.",
-  },
-  {
-    title: "Packaging and labeling",
-    description:
-      "Coordinate packaging and labeling as part of your product development and manufacturing process.",
+    image: "/images/amber-serum.jpg",
+    imageAlt: "Contract manufactured skincare products",
   },
 ];
 
