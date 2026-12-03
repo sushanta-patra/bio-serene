@@ -8,7 +8,7 @@ export default function HeroSection() {
       <p className="eyebrow">Retail / Wholesale / Private Label</p>
       <h1 className="hero-heading">
         <span>Innovative</span>
-        <span className="hero-heading-accent">Wellness Solutions</span>
+        <span className="hero-heading-accent">Wellness is new Solutions</span>
       </h1>
       <figure className="hero-visual">
         <TiltFrame className="hero-card-position">
@@ -52,9 +52,7 @@ export default function HeroSection() {
           BioSerene supports brands with cosmetic and wellness product
           development, custom formulation, and contract manufacturing.
         </p>
-        <p className="hero-categories">
-          Skincare / Haircare / Nutraceuticals
-        </p>
+        <p className="hero-categories">Skincare / Haircare / Nutraceuticals</p>
         <div className="hero-actions">
           <Link className="button button-primary" href="/#quote">
             Request a quote
