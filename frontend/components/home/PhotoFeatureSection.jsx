@@ -8,6 +8,7 @@ export default function PhotoFeatureSection() {
           src="/images/facial-treatment.jpg"
           alt="A facial skincare treatment in progress"
           fill
+          loading="eager"
           sizes="(max-width: 760px) 100vw, 36rem"
         />
       </figure>
