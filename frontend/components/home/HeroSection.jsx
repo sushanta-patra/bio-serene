@@ -8,7 +8,7 @@ export default function HeroSection() {
       <p className="eyebrow">Retail / Wholesale / Private Label</p>
       <h1 className="hero-heading">
         <span>Innovative</span>
-        <span className="hero-heading-accent">Wellness is new Solutions</span>
+        <span className="hero-heading-accent">Wellness Solutions</span>
       </h1>
       <figure className="hero-visual">
         <TiltFrame className="hero-card-position">
